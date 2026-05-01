@@ -1,0 +1,12 @@
+{
+	"fuels": [
+		{
+			"item": "modern_industrialization:coke",
+			"fuel": 4000
+		},
+		{
+			"item": "modern_industrialization:coke_block",
+			"fuel": 36000
+		}
+	]
+}
